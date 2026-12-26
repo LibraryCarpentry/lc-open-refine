@@ -26,8 +26,13 @@ OpenRefine is most useful where you have data in a simple tabular format such as
 - Get an overview of a data set
 - Resolve inconsistencies in a data set, for example standardizing date formatting
 - Help you split data up into more granular parts, for example splitting up cells with multiple authors into separate cells
-- Match local data up to other data sets - for example, in matching forms of personal names against name authority records in the Virtual International Authority File (VIAF)
+- Match local data to other datasets. For example, use the [Virtual International Authority File (VIAF)](https://viaf.org/) to match different forms of a person’s name to the same person. A name authority record identifies a person and can list variants of their name.
 - Enhance a data set with data from other sources
+
+Tabular data often comes in CSV (comma-separated values) or TSV
+(tab-separated values) files. In both formats a row represents a record. CSV
+uses commas between fields, and TSV uses tab characters. See the
+[Carpentries lesson on exporting data](https://datacarpentry.org/spreadsheet-ecology-lesson/05-exporting-data.html).
 
 Some common scenarios might be:
 
