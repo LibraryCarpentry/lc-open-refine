@@ -42,6 +42,23 @@ The 'parseHtml()' function can also be used to extract data from XML.
 
 The next exercise demonstrates this two stage process in full.
 
+:::::::::::::::::::::::::::::::::::::::::  callout
+
+## HTTP headers and the User-Agent header
+
+When OpenRefine (or a web browser) requests a URL from a web server over HTTP/HTTPS, it sends extra metadata alongside the web address in the form of name–value pairs called **[HTTP headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers)** (see also the [glossary](../learners/reference.md#http-header)).
+
+- **Not the same as column headers:** In OpenRefine and spreadsheets, "header" usually refers to a column heading (field name) at the top of a data table. An **HTTP header** is completely separate from your table's columns—it is behind-the-scenes metadata sent with each web request to tell the remote server how to handle the request.
+- **What `User-Agent` does:** The [`User-Agent`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/User-Agent) HTTP header identifies the software making the request (for example, `OpenRefine 3...`). Many APIs—including CrossRef—ask automated clients to append a contact email (`mailto:...`) to the `User-Agent` header so API administrators can monitor traffic, provide reliable service levels, and reach you if a query causes a problem.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::::: instructor
+
+Learners who have recently worked with spreadsheets or Tidy Data often associate the word "header" exclusively with column headers (field names). Pausing briefly before opening the "HTTP headers to be used when fetching URLs" section to contrast web-request metadata (HTTP headers) with table column headings helps avoid confusion.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
 :::::::::::::::::::::::::::::::::::::::  challenge
 
 ## Retrieving journal details from CrossRef via ISSN
